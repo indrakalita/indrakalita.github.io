@@ -1,0 +1,33 @@
+{
+  "_help": "Newest first. 'date' is shown as written. Keep 4-6 items; older ones can be deleted.",
+  "items": [
+    {
+      "date": "2026",
+      "text": {
+        "en": "Paper accepted at ACM SIGSPATIAL.",
+        "as": "ACM SIGSPATIAL-ত গৱেষণা-পত্ৰ গৃহীত।"
+      }
+    },
+    {
+      "date": "Aug 2026",
+      "text": {
+        "en": "Joined the Department of Mathematics & Statistics at Boston University as Research Assistant Professor.",
+        "as": "বষ্টন বিশ্ববিদ্যালয়ৰ Department of Mathematics & Statistics-ত গৱেষণা সহকাৰী অধ্যাপক হিচাপে যোগদান কৰিলোঁ।"
+      }
+    },
+    {
+      "date": "Dec 2025",
+      "text": {
+        "en": "Our paper on the health impact of disinfection byproducts received the *ACS ES&T Water* Best Paper Award for 2024.",
+        "as": "জীৱাণুনাশকৰ উপজাত পদাৰ্থৰ (disinfection byproducts) স্বাস্থ্যজনিত প্ৰভাৱৰ ওপৰত আমাৰ গৱেষণা-পত্ৰই *ACS ES&T Water*-ৰ ২০২৪ চনৰ Best Paper Award লাভ কৰিলে।"
+      }
+    },
+    {
+      "date": "",
+      "text": {
+        "en": "Data-driven rainfall prediction for Ghana published in *Artificial Intelligence for the Earth Systems* (AMS).",
+        "as": "ঘানাৰ বৰষুণৰ পূৰ্বানুমানৰ গৱেষণা-পত্ৰ *Artificial Intelligence for the Earth Systems* (AMS)-ত প্ৰকাশিত।"
+      }
+    }
+  ]
+}

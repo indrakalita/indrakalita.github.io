@@ -1,0 +1,84 @@
+{
+  "_help": "Main settings. Any text can be plain (\"text\") for both languages, or {\"en\": \"...\", \"as\": \"...\"} for separate English and Assamese. If the Assamese is missing, English is shown.",
+  "name": {
+    "en": "Indrajit Kalita",
+    "as": "ইন্দ্ৰজিৎ কলিতা"
+  },
+  "nameWithTitle": {
+    "en": "Dr. Indrajit Kalita",
+    "as": "ড° ইন্দ্ৰজিৎ কলিতা"
+  },
+  "role": {
+    "en": "Research Assistant Professor",
+    "as": "গৱেষণা সহকাৰী অধ্যাপক"
+  },
+  "department": "Department of Mathematics & Statistics",
+  "organisation": "Boston University",
+  "tagline": {
+    "en": "I build machine learning models that forecast rainfall and track a changing Earth from space, with uncertainty you can trust.",
+    "as": "মই এনে machine learning মডেল গঢ়োঁ, যিয়ে বৰষুণৰ পূৰ্বানুমান কৰে আৰু মহাকাশৰ পৰা সলনি হৈ থকা পৃথিৱীখনক নিৰীক্ষণ কৰে — লগতে নিজৰ অনিশ্চয়তাৰ বিশ্বাসযোগ্য হিচাপ দিয়ে।"
+  },
+  "photo": "assets/img/portrait.jpg",
+  "photoAlt": {
+    "en": "Portrait of Indrajit Kalita",
+    "as": "ইন্দ্ৰজিৎ কলিতাৰ প্ৰতিকৃতি"
+  },
+  "email": "indrajit@bu.edu",
+  "address": "Department of Mathematics & Statistics, Boston University, 665 Commonwealth Ave, Boston, MA 02215, USA",
+  "cv": "docs/Indrajit_Kalita.pdf",
+  "contactText": {
+    "en": "For collaborations, student projects or questions about my papers and datasets, email me. Put the project or paper title in the subject line and tell me a little about your background.",
+    "as": "সহযোগিতা, ছাত্ৰ-ছাত্ৰীৰ প্ৰকল্প, বা মোৰ গৱেষণা-পত্ৰ আৰু dataset-ৰ বিষয়ে প্ৰশ্ন থাকিলে মোক ইমেইল কৰক। Subject-ত প্ৰকল্প বা গৱেষণা-পত্ৰৰ নাম লিখক আৰু আপোনাৰ বিষয়ে অলপ জনাওক।"
+  },
+  "links": [
+    {
+      "label": "Google Scholar",
+      "icon": "scholar",
+      "url": "https://scholar.google.co.in/citations?user=K32wqykAAAAJ&hl=en"
+    },
+    {
+      "label": "ORCID",
+      "icon": "orcid",
+      "url": "https://orcid.org/0000-0002-2854-0709"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/indrakalita"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/kalita-indrajit"
+    },
+    {
+      "label": "Web of Science",
+      "icon": "wos",
+      "url": "https://www.webofscience.com/wos/author/record/HGB-6863-2022"
+    },
+    {
+      "label": "Medium",
+      "icon": "medium",
+      "url": "https://medium.com/@indrakalita09"
+    }
+  ],
+  "scholar": "https://scholar.google.co.in/citations?hl=en&user=K32wqykAAAAJ&view_op=list_works&sortby=pubdate",
+  "siteUrl": "https://indrajitkalita.com",
+  "languages": [
+    {
+      "code": "en",
+      "label": "English",
+      "short": "EN"
+    },
+    {
+      "code": "as",
+      "label": "অসমীয়া",
+      "short": "অস"
+    }
+  ],
+  "defaultLanguage": "en",
+  "description": {
+    "en": "Indrajit Kalita is a Research Assistant Professor in the Department of Mathematics & Statistics at Boston University, working on AI for weather and climate: rainfall forecasting, remote sensing, uncertainty quantification and explainable AI.",
+    "as": "ইন্দ্ৰজিৎ কলিতা বষ্টন বিশ্ববিদ্যালয়ৰ (Boston University) গণিত আৰু পৰিসংখ্যা বিভাগৰ গৱেষণা সহকাৰী অধ্যাপক। তেওঁৰ গৱেষণা বতৰ আৰু জলবায়ুৰ বাবে AI: বৰষুণৰ পূৰ্বানুমান, remote sensing, uncertainty quantification আৰু explainable AI।"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "_help": "Honours and service. Names of awards stay in English; add an 'as' version only if you want one.",
+  "honours": [
+    {
+      "year": "2026",
+      "text": "Travel Grant, ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems"
+    },
+    {
+      "year": "2024",
+      "text": "Best Paper Award, ACS ES&T Water (American Chemical Society; announced Dec 2025)"
+    },
+    {
+      "year": "2021",
+      "text": "Top 10 finalist, Machine Learning Feature Extraction Competition (ICETCI and NRSC-ISRO)"
+    },
+    {
+      "year": "2021",
+      "text": "Top 200, SAMADHAN National Online Challenge, Ministry of Education (MHRD), Government of India"
+    },
+    {
+      "year": "2020",
+      "text": "UGC-NET qualified for Assistant Professorship, National Testing Agency, India"
+    },
+    {
+      "year": "2020–2021",
+      "text": "Year-Round Internship Fellowship, CYENS Centre of Excellence, Cyprus"
+    },
+    {
+      "year": "2017–2022",
+      "text": "Junior and Senior Research Fellowships, SERB, Government of India"
+    },
+    {
+      "year": "2015",
+      "text": "Masters Fellowship, Tezpur University"
+    },
+    {
+      "year": "2008",
+      "text": "Regional Winner, National Standard Examination in Physics (NSEP), IAPT"
+    },
+    {
+      "year": "2007",
+      "text": "Anandaram Boruah Student Award, Government of Assam"
+    }
+  ],
+  "service": [
+    {
+      "text": {
+        "en": "Peer reviewer for Scientific Reports, IEEE Transactions on Artificial Intelligence, ISPRS Journal of Photogrammetry and Remote Sensing, and International Journal of Digital Earth",
+        "as": "Scientific Reports, IEEE Transactions on Artificial Intelligence, ISPRS Journal of Photogrammetry and Remote Sensing আৰু International Journal of Digital Earth-ৰ peer reviewer"
+      }
+    },
+    {
+      "text": "Technical Program Committee, 5th Congress on Intelligent Systems (Springer, 2024)"
+    },
+    {
+      "text": {
+        "en": "Poster judge: AAAS Annual Meeting (2025), CivicHacks (2025), BU Welcome Back Mini Hack (2024)",
+        "as": "Poster বিচাৰক: AAAS Annual Meeting (২০২৫), CivicHacks (২০২৫), BU Welcome Back Mini Hack (২০২৪)"
+      }
+    },
+    {
+      "text": {
+        "en": "Mentored 10+ students at Boston University, University of Twente and IIIT Guwahati",
+        "as": "Boston University, University of Twente আৰু IIIT Guwahati-ৰ ১০ জনতকৈ অধিক ছাত্ৰ-ছাত্ৰীৰ mentor"
+      }
+    },
+    {
+      "text": {
+        "en": "Member, IEEE (since 2017) and ACM (invited, since 2026)",
+        "as": "সদস্য, IEEE (২০১৭ৰ পৰা) আৰু ACM (আমন্ত্ৰিত, ২০২৬ৰ পৰা)"
+      }
+    },
+    {
+      "text": {
+        "en": "General Secretary, Welfare Board, IIIT Guwahati (2021–2022)",
+        "as": "সাধাৰণ সম্পাদক, Welfare Board, IIIT Guwahati (২০২১–২০২২)"
+      }
+    }
+  ]
+}

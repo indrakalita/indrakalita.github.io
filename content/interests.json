@@ -1,0 +1,51 @@
+{
+  "_help": "The 'What I work on' section on the home page.",
+  "keywords": [
+    "Sub-seasonal rainfall forecasting",
+    "Physics-informed neural networks (PINNs)",
+    "Bayesian & frequentist deep learning",
+    "Uncertainty quantification (UQ)",
+    "Explainable AI (XAI)",
+    "Remote sensing",
+    "Land use / land cover"
+  ],
+  "intro": {
+    "en": "I develop accurate, interpretable forecasting models for weather and climate, and use satellite and drone imagery to monitor land and measure the impact of a changing climate.",
+    "as": "বতৰ আৰু জলবায়ুৰ বাবে মই সঠিক আৰু সহজে বুজিব পৰা পূৰ্বানুমান মডেল গঢ়োঁ, আৰু উপগ্ৰহ আৰু ড্ৰোনৰ ছবিৰে ভূমি নিৰীক্ষণ কৰি জলবায়ু পৰিৱৰ্তনৰ প্ৰভাৱ জোখোঁ।"
+  },
+  "areas": [
+    {
+      "icon": "rain",
+      "title": {
+        "en": "Rainfall and seasonal forecasting",
+        "as": "বৰষুণ আৰু ঋতুভিত্তিক পূৰ্বানুমান"
+      },
+      "text": {
+        "en": "Short-term rainfall forecasts from satellite microwave data, and physics-informed deep learning that predicts tropical rainfall zones 2–6 months ahead.",
+        "as": "উপগ্ৰহৰ microwave তথ্যৰে চুটি সময়ৰ বৰষুণৰ পূৰ্বানুমান, আৰু physics-informed deep learning-ৰে ২–৬ মাহ আগতেই ক্ৰান্তীয় বৰষুণ অঞ্চলৰ পূৰ্বানুমান।"
+      }
+    },
+    {
+      "icon": "satellite",
+      "title": {
+        "en": "Earth observation and change detection",
+        "as": "Earth observation আৰু পৰিৱৰ্তন চিনাক্তকৰণ"
+      },
+      "text": {
+        "en": "Country-scale mapping from satellite imagery: counting trees, reconstructing historical land use and land cover, and detecting change across sensors, regions and seasons.",
+        "as": "উপগ্ৰহৰ ছবিৰে গোটেই দেশৰ মানচিত্ৰ: গছ গণনা, পুৰণি land use আৰু land cover-ৰ মানচিত্ৰ, আৰু বিভিন্ন sensor, অঞ্চল আৰু ঋতুত হোৱা পৰিৱৰ্তন চিনাক্তকৰণ।"
+      }
+    },
+    {
+      "icon": "trust",
+      "title": {
+        "en": "Trustworthy AI for the environment",
+        "as": "পৰিৱেশৰ বাবে বিশ্বাসযোগ্য AI"
+      },
+      "text": {
+        "en": "Bayesian inference for predictive uncertainty and explainable AI, so climate scientists can see how confident a model is and why.",
+        "as": "Bayesian inference-ৰে পূৰ্বানুমানৰ অনিশ্চয়তা আৰু explainable AI — যাতে জলবায়ু বিজ্ঞানীয়ে মডেল এটা কিমান নিশ্চিত আৰু কিয়, সেয়া বুজিব পাৰে।"
+      }
+    }
+  ]
+}

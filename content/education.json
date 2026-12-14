@@ -1,0 +1,24 @@
+{
+  "_help": "Degree names and universities stay in English.",
+  "items": [
+    {
+      "degree": "Ph.D., Computer Science & Engineering",
+      "org": "Indian Institute of Information Technology Guwahati",
+      "years": "2017–2022",
+      "note": "Advisor: Dr. Moumita Roy. Dissertation: Deep learning based adaptive land cover monitoring by analyzing remotely sensed images",
+      "link": "https://shodhganga.inflibnet.ac.in/handle/10603/428520"
+    },
+    {
+      "degree": "M.Tech., Information Technology",
+      "org": "Tezpur University",
+      "years": "2015–2017",
+      "note": "CPI 9.06/10, graduated with distinction. Dissertation: Image classification using deep convolutional neural networks"
+    },
+    {
+      "degree": "B.E., Computer Science & Engineering",
+      "org": "Gauhati University",
+      "years": "2009–2013",
+      "note": "First class (71.72%)"
+    }
+  ]
+}

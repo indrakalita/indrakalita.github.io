@@ -1,0 +1,246 @@
+{
+  "_help": "Publications stay in English (titles, authors and venues must match the published record). type: journal | conference | chapter | preprint. selected: true shows it on the home page. status (optional): accepted | underReview | preprint. Your name is highlighted automatically.",
+  "highlight": [
+    "Kalita, I."
+  ],
+  "items": [
+    {
+      "type": "conference",
+      "year": 2026,
+      "status": "accepted",
+      "selected": true,
+      "authors": "Thangaraj, P., Chakraborty, S., & Kalita, I.",
+      "title": "A novel convolutional Tsetlin architecture for classification of satellite images under limited supervision",
+      "venue": "ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems",
+      "links": [
+        {
+          "type": "preprint",
+          "url": "https://drive.google.com/file/d/1asciIr0DeaVpr49ZURvM9LtniuqDnA_J/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "type": "conference",
+      "year": 2026,
+      "selected": true,
+      "authors": "Kalita, I., & Devi, D.",
+      "title": "Beyond accuracy: uncertainty quality assessment of probabilistic U-Net models for flood mapping",
+      "venue": "IGARSS 2026 – IEEE International Geoscience and Remote Sensing Symposium, Washington, DC",
+      "details": "pp. 305–309",
+      "links": [
+        {
+          "type": "paper",
+          "url": "https://doi.org/10.1109/IGARSS60577.2026.11730540"
+        }
+      ]
+    },
+    {
+      "type": "conference",
+      "year": 2026,
+      "authors": "Vemulapalli, V. M., Chakraborty, S., Babu, K. S., & Kalita, I.",
+      "title": "SAM3-enhanced hard instance mining with explainable AI validation for addressing pixel imbalance in aerial semantic segmentation",
+      "venue": "IGARSS 2026 – IEEE International Geoscience and Remote Sensing Symposium, Washington, DC",
+      "details": "pp. 6112–6116",
+      "links": [
+        {
+          "type": "paper",
+          "url": "https://doi.org/10.1109/IGARSS60577.2026.11731044"
+        }
+      ]
+    },
+    {
+      "type": "journal",
+      "year": 2026,
+      "selected": true,
+      "authors": "Kalita, I., Vilallonga, L., & Atchadé, Y.",
+      "title": "Data-driven rainfall prediction at a regional scale: a case study with Ghana",
+      "venue": "Artificial Intelligence for the Earth Systems (American Meteorological Society)",
+      "links": [
+        {
+          "type": "pdf",
+          "url": "https://arxiv.org/pdf/2410.14062"
+        },
+        {
+          "type": "project",
+          "url": "https://math.bu.edu/people/atchade/rainfall.html/"
+        }
+      ],
+      "details": "5(1), e240116"
+    },
+    {
+      "type": "conference",
+      "year": 2024,
+      "authors": "Sonia, M., Kalita, I., & Devi, D.",
+      "title": "A breast cancer prognosis model using PyRadiomics and image segmentation from MRI data",
+      "venue": "7th International Conference on Machine Vision and Applications (ICMVA 2024, ACM), Singapore",
+      "links": [
+        {
+          "type": "paper",
+          "url": "https://doi.org/10.1145/3653946.3653951"
+        }
+      ]
+    },
+    {
+      "type": "journal",
+      "year": 2024,
+      "selected": true,
+      "authors": "Kalita, I., Kamilaris, A., Havinga, P., & Reva, I.",
+      "title": "Assessing the health impact of disinfection byproducts in drinking water",
+      "venue": "ACS ES&T Water",
+      "links": [
+        {
+          "type": "paper",
+          "url": "https://doi.org/10.1021/acsestwater.3c00664"
+        }
+      ],
+      "details": "4(4), 1564–1578",
+      "award": {
+        "en": "Best Paper Award",
+        "as": "শ্ৰেষ্ঠ গৱেষণা-পত্ৰৰ বঁটা"
+      }
+    },
+    {
+      "type": "journal",
+      "year": 2024,
+      "selected": true,
+      "authors": "Kalita, I., Chakraborty, S., Reddy, T. G. G., & Roy, M.",
+      "title": "A deep learning-based technique for firm classification and domain adaptation in land cover classification using time-series aerial images",
+      "venue": "Earth Science Informatics",
+      "details": "17(1), 655–678"
+    },
+    {
+      "type": "journal",
+      "year": 2023,
+      "selected": true,
+      "authors": "Kalita, I., Singh, G. P., & Roy, M.",
+      "title": "Crop classification using aerial images by analyzing an ensemble of DCNNs under multi-filter & multi-scale framework",
+      "venue": "Multimedia Tools and Applications",
+      "details": "82(12), 18409–18433",
+      "links": [
+        {
+          "type": "paper",
+          "url": "https://link.springer.com/article/10.1007/s11042-022-13946-1"
+        },
+        {
+          "type": "code",
+          "url": "https://github.com/indrakalita/Indian-Crop-Classification-using-UAV-Images"
+        }
+      ]
+    },
+    {
+      "type": "journal",
+      "year": 2022,
+      "selected": true,
+      "authors": "Kalita, I., & Roy, M.",
+      "title": "Class-wise subspace alignment-based unsupervised adaptive land cover classification in scene-level using deep Siamese network",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "details": "34(7), 3323–3334"
+    },
+    {
+      "type": "journal",
+      "year": 2021,
+      "authors": "Kalita, I., Kumar, R. N. S., & Roy, M.",
+      "title": "Deep learning-based cross-sensor domain adaptation under active learning for land cover classification",
+      "venue": "IEEE Geoscience and Remote Sensing Letters",
+      "details": "19, 1–5"
+    },
+    {
+      "type": "journal",
+      "year": 2020,
+      "authors": "Kalita, I., & Roy, M.",
+      "title": "Deep neural network-based heterogeneous domain adaptation using ensemble decision making in land cover classification",
+      "venue": "IEEE Transactions on Artificial Intelligence",
+      "details": "1(2), 167–180"
+    },
+    {
+      "type": "conference",
+      "year": 2025,
+      "status": "accepted",
+      "authors": "Kamilaris, A., Padubidri, C., Jamil, A., Amin, A., Kalita, I., Harti, J., Karatsiolis, S., & Guley, A.",
+      "title": "GAEA: Experiences and lessons learned from a country-scale environmental digital twin",
+      "venue": "DIGIT Workshop, IEEE International Conference on Pervasive Computing and Communications (PerCom 2025)"
+    },
+    {
+      "type": "conference",
+      "year": 2022,
+      "selected": true,
+      "authors": "Kalita, I., Mugganawar, N., & Roy, M.",
+      "title": "Unsupervised cross-sensor domain adaptation using adversarial network for land cover classification",
+      "venue": "IGARSS 2022 – IEEE International Geoscience and Remote Sensing Symposium",
+      "details": "pp. 5724–5727"
+    },
+    {
+      "type": "conference",
+      "year": 2022,
+      "authors": "Kalita, I., & Roy, M.",
+      "title": "Inception time DCNN for land cover classification by analyzing multi-temporal remotely sensed images",
+      "venue": "IGARSS 2022 – IEEE International Geoscience and Remote Sensing Symposium",
+      "details": "pp. 5736–5739",
+      "links": [
+        {
+          "type": "paper",
+          "url": "https://ieeexplore.ieee.org/abstract/document/9884128"
+        },
+        {
+          "type": "code",
+          "url": "https://github.com/indrakalita/InceptionTime_TimeSeries_LCC"
+        }
+      ]
+    },
+    {
+      "type": "conference",
+      "year": 2022,
+      "authors": "Kalita, I., & Roy, M.",
+      "title": "Deep learning method for agriculture monitoring under adaptive environment using UAV-based aerial images",
+      "venue": "2022 IEEE Region 10 Symposium (TENSYMP)",
+      "details": "pp. 1–6"
+    },
+    {
+      "type": "conference",
+      "year": 2021,
+      "selected": true,
+      "authors": "Kalita, I., Karatsiolis, S., & Kamilaris, A.",
+      "title": "Land use change detection using deep Siamese neural networks and weakly supervised learning",
+      "venue": "Computer Analysis of Images and Patterns: 19th International Conference, CAIP 2021 (Springer)",
+      "details": "pp. 24–35",
+      "links": [
+        {
+          "type": "pdf",
+          "url": "https://superworld.cyens.org.cy/andreas/papers/land_change_CAIP21.pdf"
+        }
+      ]
+    },
+    {
+      "type": "conference",
+      "year": 2019,
+      "authors": "Kalita, I., Chakraborty, S., & Roy, M.",
+      "title": "Deep ensemble network for handling class-imbalance problem in land-cover classification",
+      "venue": "International Conference on Information Technology (ICIT 2019, IEEE)",
+      "details": "pp. 505–509"
+    },
+    {
+      "type": "conference",
+      "year": 2019,
+      "authors": "Chakraborty, S., Kalita, I., & Roy, M.",
+      "title": "An adversarial learning mechanism for dealing with the class-imbalance problem in land-cover classification",
+      "venue": "International Conference on Hybrid Intelligent Systems (HIS 2019, Springer)",
+      "details": "pp. 188–196"
+    },
+    {
+      "type": "conference",
+      "year": 2019,
+      "authors": "Chakraborty, S., Kalita, I., & Roy, M.",
+      "title": "Unsupervised domain adaptation in land-cover classification under neural approach using feature-level ensemble",
+      "venue": "IGARSS 2019 – IEEE International Geoscience and Remote Sensing Symposium",
+      "details": "pp. 724–727"
+    },
+    {
+      "type": "chapter",
+      "year": 2022,
+      "authors": "Chakraborty, S., Choudhury, N., & Kalita, I.",
+      "title": "AI-based smart agriculture monitoring using ground-based and remotely sensed images",
+      "venue": "The New Advanced Society: Artificial Intelligence and Industrial Internet of Things Paradigm (Wiley)",
+      "details": "pp. 191–221"
+    }
+  ]
+}

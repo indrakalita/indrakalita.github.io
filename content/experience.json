@@ -1,0 +1,91 @@
+{
+  "_help": "Newest first. Use \"end\": \"\" for a current position.",
+  "items": [
+    {
+      "role": {
+        "en": "Research Assistant Professor",
+        "as": "গৱেষণা সহকাৰী অধ্যাপক"
+      },
+      "org": "Department of Mathematics & Statistics, Boston University",
+      "place": {
+        "en": "Boston, Massachusetts, USA",
+        "as": "বষ্টন, মেছাচুছেটছ, আমেৰিকা"
+      },
+      "start": "Aug 2026",
+      "end": ""
+    },
+    {
+      "role": "Postdoctoral Researcher",
+      "org": "Faculty of Computing & Data Sciences, Boston University",
+      "place": {
+        "en": "Boston, Massachusetts, USA",
+        "as": "বষ্টন, মেছাচুছেটছ, আমেৰিকা"
+      },
+      "start": "Aug 2023",
+      "end": "Jul 2026",
+      "text": {
+        "en": "Scalable Bayesian methods and physics-informed deep learning for climate resilience. Advisor: Prof. Yves Atchadé.",
+        "as": "জলবায়ু সহনশীলতাৰ বাবে Bayesian পদ্ধতি আৰু physics-informed deep learning। পৰামৰ্শদাতা: Prof. Yves Atchadé।"
+      }
+    },
+    {
+      "role": "Research Associate",
+      "org": "SuPerWorld MRG, CYENS Centre of Excellence",
+      "place": {
+        "en": "Nicosia, Cyprus",
+        "as": "নিকোচিয়া, চাইপ্ৰাছ"
+      },
+      "start": "Jun 2022",
+      "end": "Jun 2023",
+      "text": {
+        "en": "Large-scale geospatial modelling and Earth observation for environmental sustainability; Work Package 2 lead in H2OforAll. Advisor: Dr. Andreas Kamilaris.",
+        "as": "পৰিৱেশৰ সুৰক্ষাৰ বাবে বৃহৎ পৰিসৰৰ geospatial modelling আৰু Earth observation; H2OforAll-ৰ Work Package 2-ৰ নেতৃত্ব। পৰামৰ্শদাতা: Dr. Andreas Kamilaris।"
+      }
+    },
+    {
+      "role": "Research Intern (Year-Round Internship Fellowship)",
+      "org": "SuPerWorld MRG, CYENS Centre of Excellence",
+      "place": {
+        "en": "Nicosia, Cyprus",
+        "as": "নিকোচিয়া, চাইপ্ৰাছ"
+      },
+      "start": "Dec 2020",
+      "end": "May 2022",
+      "text": {
+        "en": "Land use and land cover monitoring around Cyprus.",
+        "as": "চাইপ্ৰাছৰ land use আৰু land cover নিৰীক্ষণ।"
+      }
+    },
+    {
+      "role": "Graduate Teaching Assistant",
+      "org": "Indian Institute of Information Technology Guwahati",
+      "place": {
+        "en": "Guwahati, Assam, India",
+        "as": "গুৱাহাটী, অসম, ভাৰত"
+      },
+      "start": "2017",
+      "end": "2022",
+      "text": {
+        "en": "Led lab sessions for 100+ students per semester in machine learning, deep learning, data structures, algorithms, DBMS and C programming.",
+        "as": "প্ৰতি ছেমিষ্টাৰত ১০০ জনতকৈ অধিক ছাত্ৰ-ছাত্ৰীৰ বাবে machine learning, deep learning, data structures, algorithms, DBMS আৰু C programming-ৰ lab পৰিচালনা।"
+      }
+    },
+    {
+      "role": {
+        "en": "Assistant Project Engineer",
+        "as": "সহকাৰী প্ৰকল্প অভিযন্তা"
+      },
+      "org": "Dept. of Electronics & Electrical Engineering, IIT Guwahati",
+      "place": {
+        "en": "Guwahati, Assam, India",
+        "as": "গুৱাহাটী, অসম, ভাৰত"
+      },
+      "start": "Apr 2014",
+      "end": "Jul 2015",
+      "text": {
+        "en": "Text-to-speech (TTS) system for Assamese and Manipuri.",
+        "as": "অসমীয়া আৰু মণিপুৰী ভাষাৰ বাবে text-to-speech (TTS) ব্যৱস্থা।"
+      }
+    }
+  ]
+}

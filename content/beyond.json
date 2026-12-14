@@ -1,0 +1,16 @@
+{
+  "_help": "The 'Beyond research' strip on the home page, and the short bio on the biography page.",
+  "text": {
+    "en": "Outside the lab I play cricket and pickleball, go running, cook, and read non-fiction. The photo here is from my Journey Through Pixels collection.",
+    "as": "লেবৰ বাহিৰত মই ক্ৰিকেট আৰু pickleball খেলোঁ, দৌৰোঁ, ৰান্ধোঁ, আৰু non-fiction কিতাপ পঢ়োঁ। ইয়াৰ ছবিখন মোৰ Journey Through Pixels সংগ্ৰহৰ পৰা।"
+  },
+  "photo": "assets/img/journey-through-pixels.jpg",
+  "photoAlt": {
+    "en": "Rain on a window above a city street",
+    "as": "চহৰৰ পথৰ ওপৰত খিৰিকীত বৰষুণৰ টোপাল"
+  },
+  "shortBio": {
+    "en": "Indrajit Kalita is a Research Assistant Professor in the Department of Mathematics & Statistics at Boston University. He develops Bayesian and physics-informed deep learning methods for rainfall and seasonal climate forecasting, with a focus on uncertainty quantification and explainable AI. He previously worked at the CYENS Centre of Excellence in Cyprus, where he built country-scale Earth observation models, and received his Ph.D. from IIIT Guwahati, India.",
+    "as": "ইন্দ্ৰজিৎ কলিতা বষ্টন বিশ্ববিদ্যালয়ৰ (Boston University) Department of Mathematics & Statistics-ৰ গৱেষণা সহকাৰী অধ্যাপক। তেওঁ বৰষুণ আৰু ঋতুভিত্তিক জলবায়ুৰ পূৰ্বানুমানৰ বাবে Bayesian আৰু physics-informed deep learning পদ্ধতি উদ্ভাৱন কৰে, বিশেষকৈ uncertainty quantification আৰু explainable AI-ৰ ওপৰত। ইয়াৰ আগতে তেওঁ চাইপ্ৰাছৰ CYENS Centre of Excellence-ত গোটেই দেশৰ Earth observation মডেল গঢ়িছিল, আৰু IIIT Guwahati-ৰ পৰা পিএইচডি লাভ কৰিছিল।"
+  }
+}

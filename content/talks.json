@@ -1,0 +1,15 @@
+{
+  "_help": "Invited talks, newest first. Talk titles and event names stay in English.",
+  "items": [
+    {
+      "date": "Nov 2024",
+      "title": "Rainfall forecasting: a data-driven approach",
+      "event": "Three-Day Workshop on Machine Learning Applications in Remote Sensing, IIITDM Kurnool, India"
+    },
+    {
+      "date": "Mar 2024",
+      "title": "Fusion of remote sensing with deep learning for Earth observation",
+      "event": "International Conference on Data-Driven AI (ICDDA), Kaziranga University, Assam, India"
+    }
+  ]
+}

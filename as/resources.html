@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="as">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ডেটা আৰু ক&#x27;ড | ইন্দ্ৰজিৎ কলিতা</title>
+  <meta name="description" content="Land cover আৰু শস্য শ্ৰেণীবিভাজনৰ বাবে মই প্ৰস্তুত কৰা datasets, আৰু কিছুমান সৰু open-source সঁজুলি।">
+  <meta name="author" content="Indrajit Kalita">
+  <link rel="canonical" href="https://indrajitkalita.com/as/resources.html">
+  <link rel="alternate" hreflang="en" href="https://indrajitkalita.com/resources.html">
+  <link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/resources.html">
+  <link rel="alternate" hreflang="x-default" href="https://indrajitkalita.com/resources.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ইন্দ্ৰজিৎ কলিতা">
+  <meta property="og:title" content="ডেটা আৰু ক&#x27;ড | ইন্দ্ৰজিৎ কলিতা">
+  <meta property="og:description" content="Land cover আৰু শস্য শ্ৰেণীবিভাজনৰ বাবে মই প্ৰস্তুত কৰা datasets, আৰু কিছুমান সৰু open-source সঁজুলি।">
+  <meta property="og:url" content="https://indrajitkalita.com/as/resources.html">
+  <meta property="og:image" content="https://indrajitkalita.com/assets/img/portrait.jpg">
+  <meta property="og:locale" content="as_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#EEF3F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0C1A21" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/literata-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>
+    (function () { var t; try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t); })();
+  </script>
+  <script src="../assets/vendor/marked.min.js" defer></script>
+  <script src="../assets/js/icons.js" defer></script>
+  <script src="../assets/js/app.js" defer></script>
+</head>
+<body data-page="resources" data-lang="as" data-root="../">
+  <a class="skip-link" href="#main">মূল বিষয়লৈ যাওক</a>
+  <header class="site-header" id="site-header">
+        <div class="wrap bar">
+          <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M4.5 18.5c4-5 7.5 1.5 11.5-2.5s7-2.5 11.5 0" fill="none" stroke="var(--belt)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 4.2"></path><path d="M11 9.5v2.5M16 7.5v2.5M21 9.5v2.5M13.5 22v2M18.5 22v2" stroke="var(--rain)" stroke-width="1.8" stroke-linecap="round"></path></svg><span>ইন্দ্ৰজিৎ কলিতা</span></a>
+          <nav class="nav" id="nav" aria-label="মেনু">
+            <a href="index.html">পৰিচয়</a><a href="research.html">গৱেষণা</a><a href="publications.html">প্ৰকাশন</a><a href="resources.html" aria-current="page">ডেটা আৰু ক'ড</a><a href="writing.html">লেখা</a>
+            <a href="index.html#contact">যোগাযোগ</a>
+          </nav>
+          <div class="tools">
+            <div class="lang-switch" role="group" aria-label="এই পৃষ্ঠাটো পঢ়ক"><a href="../resources.html" hreflang="en" lang="en" data-lang="en" aria-current="false" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="resources.html" hreflang="as" lang="as" data-lang="as" aria-current="true" title="অসমীয়া"><span aria-hidden="true">অস</span><span class="sr-only">অসমীয়া</span></a></div>
+            <button class="icon-btn" id="theme-btn" type="button" aria-label="আন্ধাৰ থীম"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"></path></svg></button>
+            <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="মেনু"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+          </div>
+        </div>
+      </header>
+  <main id="main">
+    <header class="page-title">
+      <div class="wrap" style="position:relative"><h1>ডেটা আৰু ক'ড</h1><p>Land cover আৰু শস্য শ্ৰেণীবিভাজনৰ বাবে মই প্ৰস্তুত কৰা datasets, আৰু কিছুমান সৰু open-source সঁজুলি।</p></div>
+    </header>
+      <div class="wrap">
+        <h2 class="sub-head">Datasets</h2>
+        <div>
+          <article class="dataset" id="ascd">
+            <figure><img src="../assets/img/datasets/ascd.jpg" alt="Sample images from 14 land cover classes" loading="lazy"></figure>
+            <div>
+              <h3 lang="en">Asian Subcontinent Dataset (ASCD)</h3>
+              <ul class="facts" lang="en"><li>14 land cover classes</li><li>1,674 images</li><li>227 × 227 × 3</li><li>India, Bangladesh, Sri Lanka</li></ul>
+              <p lang="en">Multi-sensor images collected across India, Bangladesh and Sri Lanka, covering 14 land cover classes with 100 to 204 images per class.</p>
+              <p class="access"><strong>কেনেকৈ পাব:</strong> ইমেইলৰ জৰিয়তে অনুৰোধ কৰিলে পাব। <a href="mailto:indrajit@bu.edu?subject=Dataset%20request%3A%20Asian%20Subcontinent%20Dataset%20(ASCD)">indrajit@bu.edu</a></p>
+              <details class="cite"><summary>এই dataset ব্যৱহাৰ কৰিলে অনুগ্ৰহ কৰি উল্লেখ কৰক</summary><ol lang="en"><li><span class="me">Kalita, I.</span>, &amp; Roy, M. (2020). Deep neural network-based heterogeneous domain adaptation using ensemble decision making in land cover classification. IEEE Transactions on Artificial Intelligence, 1(2), 167–180.</li><li><span class="me">Kalita, I.</span>, &amp; Roy, M. (2022). Class-wise subspace alignment-based unsupervised adaptive land cover classification in scene-level using deep Siamese network. IEEE Transactions on Neural Networks and Learning Systems.</li></ol></details>
+              <div class="links"><a href="https://ieeexplore.ieee.org/abstract/document/9716781" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg>Dataset paper</a></div>
+            </div>
+          </article>
+          <article class="dataset" id="karc">
+            <figure><img src="../assets/img/datasets/karc.jpg" alt="Sample drone images from 12 crop classes" loading="lazy"></figure>
+            <div>
+              <h3 lang="en">Kolkata Agricultural Region Crop dataset (KARC)</h3>
+              <ul class="facts" lang="en"><li>12 crop classes</li><li>5,622 images</li><li>RGB drone imagery</li><li>Bongaon, near Kolkata, India</li></ul>
+              <p lang="en">RGB aerial images captured by drone near Kolkata (Bongaon), India, between August and December 2019. Each class has 138 to 1,196 images.</p>
+              <p class="access"><strong>কেনেকৈ পাব:</strong> ইমেইলৰ জৰিয়তে অনুৰোধ কৰিলে পাব। <a href="mailto:indrajit@bu.edu?subject=Dataset%20request%3A%20Kolkata%20Agricultural%20Region%20Crop%20dataset%20(KARC)">indrajit@bu.edu</a></p>
+              <details class="cite"><summary>এই dataset ব্যৱহাৰ কৰিলে অনুগ্ৰহ কৰি উল্লেখ কৰক</summary><ol lang="en"><li><span class="me">Kalita, I.</span>, Singh, G. P., &amp; Roy, M. (2023). Crop classification using aerial images by analyzing an ensemble of DCNNs under multi-filter &amp; multi-scale framework. Multimedia Tools and Applications, 82(12), 18409–18433.</li></ol></details>
+              <div class="links"><a href="https://link.springer.com/article/10.1007/s11042-022-13946-1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg>Dataset paper</a><a href="https://github.com/indrakalita/Indian-Crop-Classification-using-UAV-Images" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"></path></svg>Code</a></div>
+            </div>
+          </article>
+          <article class="dataset" id="aarc">
+            <figure><img src="../assets/img/datasets/aarc.jpg" alt="Sample drone images from 12 crop classes in Assam" loading="lazy"></figure>
+            <div>
+              <h3 lang="en">Assam Agricultural Region Crop dataset (AARC)</h3>
+              <ul class="facts" lang="en"><li>12 crop classes</li><li>3,759 images</li><li>RGB drone imagery</li><li>Bartari and Kharupetia, Assam</li></ul>
+              <p lang="en">RGB aerial images captured by drone at Bartari and Kharupetia in Assam, India, between August and December 2019. Each class has 178 to 545 images.</p>
+              <p class="access"><strong>কেনেকৈ পাব:</strong> ইমেইলৰ জৰিয়তে অনুৰোধ কৰিলে পাব। <a href="mailto:indrajit@bu.edu?subject=Dataset%20request%3A%20Assam%20Agricultural%20Region%20Crop%20dataset%20(AARC)">indrajit@bu.edu</a></p>
+              <details class="cite"><summary>এই dataset ব্যৱহাৰ কৰিলে অনুগ্ৰহ কৰি উল্লেখ কৰক</summary><ol lang="en"><li><span class="me">Kalita, I.</span>, Singh, G. P., &amp; Roy, M. (2023). Crop classification using aerial images by analyzing an ensemble of DCNNs under multi-filter &amp; multi-scale framework. Multimedia Tools and Applications, 82(12), 18409–18433.</li></ol></details>
+              <div class="links"><a href="https://link.springer.com/article/10.1007/s11042-022-13946-1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg>Dataset paper</a><a href="https://github.com/indrakalita/Indian-Crop-Classification-using-UAV-Images" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"></path></svg>Code</a></div>
+            </div>
+          </article>
+          <article class="dataset" id="esd">
+            <figure><img src="../assets/img/datasets/esd.jpg" alt="Grid of multi-season satellite images over Eastern India and Bangladesh" loading="lazy"></figure>
+            <div>
+              <h3 lang="en">Eastern Sub-continent Dataset (ESD)</h3>
+              <ul class="facts" lang="en"><li>6 land cover classes</li><li>981 survey sites</li><li>5 seasons per site, 2016–18</li><li>300 × 300 × 3</li></ul>
+              <p lang="en">Images over Eastern India and Bangladesh for agriculture, forest, river, beach, residential area and seawater. Each site has five images taken in different seasons of the year.</p>
+              <p class="access"><strong>কেনেকৈ পাব:</strong> ইমেইলৰ জৰিয়তে অনুৰোধ কৰিলে পাব। <a href="mailto:indrajit@bu.edu?subject=Dataset%20request%3A%20Eastern%20Sub-continent%20Dataset%20(ESD)">indrajit@bu.edu</a></p>
+              <details class="cite"><summary>এই dataset ব্যৱহাৰ কৰিলে অনুগ্ৰহ কৰি উল্লেখ কৰক</summary><ol lang="en"><li><span class="me">Kalita, I.</span>, &amp; Roy, M. (2022). Inception time DCNN for land cover classification by analyzing multi-temporal remotely sensed images. In IGARSS 2022 – IEEE International Geoscience and Remote Sensing Symposium (pp. 5736–5739). IEEE.</li></ol></details>
+              <div class="links"><a href="https://ieeexplore.ieee.org/abstract/document/9884128" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg>Dataset paper</a><a href="https://github.com/indrakalita/InceptionTime_TimeSeries_LCC" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"></path></svg>Code</a></div>
+            </div>
+          </article>
+          <article class="dataset" id="wsd">
+            <figure><img src="../assets/img/datasets/wsd.jpg" alt="Grid of multi-season satellite images over Western India and Pakistan" loading="lazy"></figure>
+            <div>
+              <h3 lang="en">Western Sub-continent Dataset (WSD)</h3>
+              <ul class="facts" lang="en"><li>6 land cover classes</li><li>1,215 survey sites</li><li>5 seasons per site, 2016–18</li><li>300 × 300 × 3</li></ul>
+              <p lang="en">Images over Western India and Pakistan for agriculture, forest, river, beach, residential area and seawater. Each site has five images taken in different seasons of the year.</p>
+              <p class="access"><strong>কেনেকৈ পাব:</strong> ইমেইলৰ জৰিয়তে অনুৰোধ কৰিলে পাব। <a href="mailto:indrajit@bu.edu?subject=Dataset%20request%3A%20Western%20Sub-continent%20Dataset%20(WSD)">indrajit@bu.edu</a></p>
+              <details class="cite"><summary>এই dataset ব্যৱহাৰ কৰিলে অনুগ্ৰহ কৰি উল্লেখ কৰক</summary><ol lang="en"><li><span class="me">Kalita, I.</span>, &amp; Roy, M. (2022). Inception time DCNN for land cover classification by analyzing multi-temporal remotely sensed images. In IGARSS 2022 – IEEE International Geoscience and Remote Sensing Symposium (pp. 5736–5739). IEEE.</li></ol></details>
+              <div class="links"><a href="https://ieeexplore.ieee.org/abstract/document/9884128" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg>Dataset paper</a><a href="https://github.com/indrakalita/InceptionTime_TimeSeries_LCC" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"></path></svg>Code</a></div>
+            </div>
+          </article></div>
+        <h2 class="sub-head" style="margin-top:1rem">Software আৰু অন্যান্য প্ৰকল্প</h2>
+        <div class="software">
+          <a class="soft" href="https://github.com/indrakalita/BibTex-DuplicateFinder" target="_blank" rel="noopener">
+            <h3 lang="en"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>BibTeX Duplicate Finder</h3>
+            <p>Journal, conference, thesis আৰু কিতাপৰ শিৰোনাম তুলনা কৰি BibTeX ফাইলত দুবাৰকৈ থকা entry বিচাৰি উলিওৱা এটা Flask web app।</p>
+            <ul class="tags" lang="en"><li>Python</li><li>Flask</li></ul>
+          </a>
+          <a class="soft" href="https://github.com/indrakalita/USA2INDIA-unitconverer" target="_blank" rel="noopener">
+            <h3 lang="en"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>USA2INDIA unit converter</h3>
+            <p>আমেৰিকা আৰু ভাৰতৰ জোখ-মাখৰ মাজত ওজন, তৰল পদাৰ্থৰ আয়তন আদি সলনি কৰা এটা web app।</p>
+            <ul class="tags" lang="en"><li>Web app</li></ul>
+          </a></div>
+      </div></main>
+  <footer class="site-footer" id="site-footer">
+        <div class="wrap foot">
+          <div>© ২০২৬ ইন্দ্ৰজিৎ কলিতা. সৰ্বস্বত্ব সংৰক্ষিত।<br>সাধাৰণ টেক্সট ফাইলৰ পৰা নিৰ্মিত। শেহতীয়া আপডেট: December 2026</div>
+          <div class="profiles"><a href="https://scholar.google.co.in/citations?user=K32wqykAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"></path></svg></a><a href="https://orcid.org/0000-0002-2854-0709" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"></path></svg></a><a href="https://github.com/indrakalita" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></a><a href="https://linkedin.com/in/kalita-indrajit" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"></path></svg></a><a href="https://www.webofscience.com/wos/author/record/HGB-6863-2022" target="_blank" rel="noopener" aria-label="Web of Science" title="Web of Science"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.262 18a20.588 20.588 0 0 0 3.246-1.476 20.954 20.954 0 0 0 2.852-2.064A14.46 14.46 0 0 0 19.82 12c.328.328.622.688.884 1.082.328.394.592.786.788 1.18.262.46.524.886.786 1.28.198.458.394.884.59 1.278a23.172 23.172 0 0 1-2.654 2.46 38.765 38.765 0 0 1-2.952 1.966A29.612 29.612 0 0 1 10.574 24l-.788-1.18c-.26-.46-.524-.886-.786-1.28-.209-.42-.406-.846-.59-1.278l-.59-1.376A20.4 20.4 0 0 0 11.26 18h.002zm2.754-16.918a29.61 29.61 0 0 1 3.246 1.574c.984.59 1.968 1.246 2.952 1.966a47.566 47.566 0 0 1 2.654 2.46c-.196.46-.392.886-.59 1.28-.26.458-.524.884-.786 1.278a6.16 6.16 0 0 1-.788 1.18c-.273.409-.568.803-.884 1.18a18.072 18.072 0 0 0-2.46-2.558 20.936 20.936 0 0 0-2.852-2.064 20.4 20.4 0 0 0-6.688-2.36l.59-1.38c.196-.392.394-.82.59-1.278l.786-1.18.788-1.18c1.18.262 2.328.622 3.442 1.082zm-7.574 18c-.524.066-1.016.1-1.474.1H3.492c-.46 0-.92-.034-1.378-.1a34.28 34.28 0 0 1-.786-3.54 32.942 32.942 0 0 1 0-7.18c.196-1.18.46-2.33.786-3.444l1.378-.196h1.476c.46 0 .95.032 1.474.098l1.378.196-.59 1.77c-.262.984-.46 2-.59 3.05-.066.984-.1 2-.1 3.05.066 1.048.198 2.064.394 3.048.262 1.05.558 2.034.886 2.952-.46.13-.92.196-1.378.196z"></path></svg></a><a href="https://medium.com/@indrakalita09" target="_blank" rel="noopener" aria-label="Medium" title="Medium"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"></path></svg></a></div>
+        </div>
+      </footer>
+</body>
+</html>

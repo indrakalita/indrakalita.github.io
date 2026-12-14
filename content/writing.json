@@ -1,0 +1,15 @@
+{
+  "_help": "Articles. Titles stay in the language they were written in; the summary can have an Assamese version.",
+  "items": [
+    {
+      "date": "",
+      "where": "Medium",
+      "title": "Getting started with ERA5: accessing climate reanalysis data the easy way",
+      "summary": {
+        "en": "A beginner-friendly guide to retrieving ERA5 reanalysis data with Python, the ERA5 API and other open tools.",
+        "as": "Python আৰু ERA5 API ব্যৱহাৰ কৰি ERA5 reanalysis তথ্য সংগ্ৰহ কৰাৰ নতুনসকলৰ বাবে সহজ নিৰ্দেশিকা।"
+      },
+      "url": "https://medium.com/@indrakalita09/getting-started-with-era5-accessing-climate-reanalysis-data-the-easy-way-ac150609a58e"
+    }
+  ]
+}

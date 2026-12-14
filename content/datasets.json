@@ -1,0 +1,172 @@
+{
+  "_help": "Datasets. Technical descriptions stay in English. 'access' explains how people get the data; 'download' can be a direct link if you add one.",
+  "items": [
+    {
+      "name": "Asian Subcontinent Dataset (ASCD)",
+      "image": "assets/img/datasets/ascd.jpg",
+      "imageAlt": "Sample images from 14 land cover classes",
+      "facts": [
+        "14 land cover classes",
+        "1,674 images",
+        "227 × 227 × 3",
+        "India, Bangladesh, Sri Lanka"
+      ],
+      "description": "Multi-sensor images collected across India, Bangladesh and Sri Lanka, covering 14 land cover classes with 100 to 204 images per class.",
+      "access": {
+        "en": "Available on request by email.",
+        "as": "ইমেইলৰ জৰিয়তে অনুৰোধ কৰিলে পাব।"
+      },
+      "cite": [
+        "Kalita, I., & Roy, M. (2020). Deep neural network-based heterogeneous domain adaptation using ensemble decision making in land cover classification. IEEE Transactions on Artificial Intelligence, 1(2), 167–180.",
+        "Kalita, I., & Roy, M. (2022). Class-wise subspace alignment-based unsupervised adaptive land cover classification in scene-level using deep Siamese network. IEEE Transactions on Neural Networks and Learning Systems."
+      ],
+      "links": [
+        {
+          "type": "dataset",
+          "url": "https://ieeexplore.ieee.org/abstract/document/9716781"
+        }
+      ]
+    },
+    {
+      "name": "Kolkata Agricultural Region Crop dataset (KARC)",
+      "image": "assets/img/datasets/karc.jpg",
+      "imageAlt": "Sample drone images from 12 crop classes",
+      "facts": [
+        "12 crop classes",
+        "5,622 images",
+        "RGB drone imagery",
+        "Bongaon, near Kolkata, India"
+      ],
+      "description": "RGB aerial images captured by drone near Kolkata (Bongaon), India, between August and December 2019. Each class has 138 to 1,196 images.",
+      "access": {
+        "en": "Available on request by email.",
+        "as": "ইমেইলৰ জৰিয়তে অনুৰোধ কৰিলে পাব।"
+      },
+      "cite": [
+        "Kalita, I., Singh, G. P., & Roy, M. (2023). Crop classification using aerial images by analyzing an ensemble of DCNNs under multi-filter & multi-scale framework. Multimedia Tools and Applications, 82(12), 18409–18433."
+      ],
+      "links": [
+        {
+          "type": "dataset",
+          "url": "https://link.springer.com/article/10.1007/s11042-022-13946-1"
+        },
+        {
+          "type": "code",
+          "url": "https://github.com/indrakalita/Indian-Crop-Classification-using-UAV-Images"
+        }
+      ]
+    },
+    {
+      "name": "Assam Agricultural Region Crop dataset (AARC)",
+      "image": "assets/img/datasets/aarc.jpg",
+      "imageAlt": "Sample drone images from 12 crop classes in Assam",
+      "facts": [
+        "12 crop classes",
+        "3,759 images",
+        "RGB drone imagery",
+        "Bartari and Kharupetia, Assam"
+      ],
+      "description": "RGB aerial images captured by drone at Bartari and Kharupetia in Assam, India, between August and December 2019. Each class has 178 to 545 images.",
+      "access": {
+        "en": "Available on request by email.",
+        "as": "ইমেইলৰ জৰিয়তে অনুৰোধ কৰিলে পাব।"
+      },
+      "cite": [
+        "Kalita, I., Singh, G. P., & Roy, M. (2023). Crop classification using aerial images by analyzing an ensemble of DCNNs under multi-filter & multi-scale framework. Multimedia Tools and Applications, 82(12), 18409–18433."
+      ],
+      "links": [
+        {
+          "type": "dataset",
+          "url": "https://link.springer.com/article/10.1007/s11042-022-13946-1"
+        },
+        {
+          "type": "code",
+          "url": "https://github.com/indrakalita/Indian-Crop-Classification-using-UAV-Images"
+        }
+      ]
+    },
+    {
+      "name": "Eastern Sub-continent Dataset (ESD)",
+      "image": "assets/img/datasets/esd.jpg",
+      "imageAlt": "Grid of multi-season satellite images over Eastern India and Bangladesh",
+      "facts": [
+        "6 land cover classes",
+        "981 survey sites",
+        "5 seasons per site, 2016–18",
+        "300 × 300 × 3"
+      ],
+      "description": "Images over Eastern India and Bangladesh for agriculture, forest, river, beach, residential area and seawater. Each site has five images taken in different seasons of the year.",
+      "access": {
+        "en": "Available on request by email.",
+        "as": "ইমেইলৰ জৰিয়তে অনুৰোধ কৰিলে পাব।"
+      },
+      "cite": [
+        "Kalita, I., & Roy, M. (2022). Inception time DCNN for land cover classification by analyzing multi-temporal remotely sensed images. In IGARSS 2022 – IEEE International Geoscience and Remote Sensing Symposium (pp. 5736–5739). IEEE."
+      ],
+      "links": [
+        {
+          "type": "dataset",
+          "url": "https://ieeexplore.ieee.org/abstract/document/9884128"
+        },
+        {
+          "type": "code",
+          "url": "https://github.com/indrakalita/InceptionTime_TimeSeries_LCC"
+        }
+      ]
+    },
+    {
+      "name": "Western Sub-continent Dataset (WSD)",
+      "image": "assets/img/datasets/wsd.jpg",
+      "imageAlt": "Grid of multi-season satellite images over Western India and Pakistan",
+      "facts": [
+        "6 land cover classes",
+        "1,215 survey sites",
+        "5 seasons per site, 2016–18",
+        "300 × 300 × 3"
+      ],
+      "description": "Images over Western India and Pakistan for agriculture, forest, river, beach, residential area and seawater. Each site has five images taken in different seasons of the year.",
+      "access": {
+        "en": "Available on request by email.",
+        "as": "ইমেইলৰ জৰিয়তে অনুৰোধ কৰিলে পাব।"
+      },
+      "cite": [
+        "Kalita, I., & Roy, M. (2022). Inception time DCNN for land cover classification by analyzing multi-temporal remotely sensed images. In IGARSS 2022 – IEEE International Geoscience and Remote Sensing Symposium (pp. 5736–5739). IEEE."
+      ],
+      "links": [
+        {
+          "type": "dataset",
+          "url": "https://ieeexplore.ieee.org/abstract/document/9884128"
+        },
+        {
+          "type": "code",
+          "url": "https://github.com/indrakalita/InceptionTime_TimeSeries_LCC"
+        }
+      ]
+    }
+  ],
+  "software": [
+    {
+      "name": "BibTeX Duplicate Finder",
+      "description": {
+        "en": "A Flask web app that finds duplicate entries in a BibTeX file by comparing the titles of journal articles, conference papers, theses and books.",
+        "as": "Journal, conference, thesis আৰু কিতাপৰ শিৰোনাম তুলনা কৰি BibTeX ফাইলত দুবাৰকৈ থকা entry বিচাৰি উলিওৱা এটা Flask web app।"
+      },
+      "tags": [
+        "Python",
+        "Flask"
+      ],
+      "url": "https://github.com/indrakalita/BibTex-DuplicateFinder"
+    },
+    {
+      "name": "USA2INDIA unit converter",
+      "description": {
+        "en": "A web app that converts weight, liquid volume and other units between US and Indian measurement systems.",
+        "as": "আমেৰিকা আৰু ভাৰতৰ জোখ-মাখৰ মাজত ওজন, তৰল পদাৰ্থৰ আয়তন আদি সলনি কৰা এটা web app।"
+      },
+      "tags": [
+        "Web app"
+      ],
+      "url": "https://github.com/indrakalita/USA2INDIA-unitconverer"
+    }
+  ]
+}

@@ -1,23 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
-   <url>
-      <loc>https://indrajitkalita.com/</loc>
-      <priority>1.0</priority>
-   </url>
-   <url>
-      <loc>https://indrajitkalita.com/projects.html</loc>
-      <priority>0.8</priority>
-   </url>
-   <url>
-      <loc>https://indrajitkalita.com/resources.html</loc>
-      <priority>0.8</priority>
-   </url>
-   <url>
-      <loc>https://indrajitkalita.com/full_bio.html</loc>
-      <priority>0.5</priority>
-   </url>
-   <url>
-      <loc>https://indrajitkalita.com/contact.html</loc>
-      <priority>0.5</priority>
-   </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://indrajitkalita.com/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/"/></url>
+  <url><loc>https://indrajitkalita.com/as/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/"/></url>
+  <url><loc>https://indrajitkalita.com/research.html</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/research.html"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/research.html"/></url>
+  <url><loc>https://indrajitkalita.com/as/research.html</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/research.html"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/research.html"/></url>
+  <url><loc>https://indrajitkalita.com/publications.html</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/publications.html"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/publications.html"/></url>
+  <url><loc>https://indrajitkalita.com/as/publications.html</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/publications.html"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/publications.html"/></url>
+  <url><loc>https://indrajitkalita.com/resources.html</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/resources.html"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/resources.html"/></url>
+  <url><loc>https://indrajitkalita.com/as/resources.html</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/resources.html"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/resources.html"/></url>
+  <url><loc>https://indrajitkalita.com/writing.html</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/writing.html"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/writing.html"/></url>
+  <url><loc>https://indrajitkalita.com/as/writing.html</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/writing.html"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/writing.html"/></url>
+  <url><loc>https://indrajitkalita.com/bio.html</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/bio.html"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/bio.html"/></url>
+  <url><loc>https://indrajitkalita.com/as/bio.html</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://indrajitkalita.com/bio.html"/><xhtml:link rel="alternate" hreflang="as" href="https://indrajitkalita.com/as/bio.html"/></url>
 </urlset>

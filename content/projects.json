@@ -1,0 +1,202 @@
+{
+  "_help": "Research projects. status: ongoing | past. featured: true shows it on the home page. Titles and summaries can have English and Assamese.",
+  "items": [
+    {
+      "status": "ongoing",
+      "featured": true,
+      "image": "assets/img/projects/seasonal-rainbelt.jpg",
+      "imageAlt": "Map of mean rainfall over West and Central Africa with the rainbelt (ITCZ) traced in red",
+      "title": {
+        "en": "Seasonal rainbelt forecasting",
+        "as": "ঋতুভিত্তিক বৰষুণ-বলয়ৰ পূৰ্বানুমান"
+      },
+      "summary": {
+        "en": "Predicting tropical rainfall zones over West Africa 2–6 months ahead by building physical constraints into deep learning (physics-informed neural networks). With Natesh Pillai, Peter Huybers and Yves Atchadé; manuscript in preparation.",
+        "as": "পদাৰ্থবিজ্ঞানৰ নিয়ম deep learning-ত যোগ কৰি (physics-informed neural networks) পশ্চিম আফ্ৰিকাৰ ক্ৰান্তীয় বৰষুণ অঞ্চলৰ ২–৬ মাহ আগতীয়া পূৰ্বানুমান। Natesh Pillai, Peter Huybers আৰু Yves Atchadé-ৰ সৈতে; গৱেষণা-পত্ৰ প্ৰস্তুত হৈ আছে।"
+      },
+      "tags": [
+        "PINNs",
+        "Seasonal forecasting",
+        "West Africa"
+      ]
+    },
+    {
+      "status": "ongoing",
+      "featured": true,
+      "image": "assets/img/projects/rainfall-ghana.jpg",
+      "imageAlt": "Map of West Africa with Ghana outlined as the study area",
+      "title": {
+        "en": "Rainfall forecasting for Ghana",
+        "as": "ঘানাৰ বৰষুণৰ পূৰ্বানুমান"
+      },
+      "summary": {
+        "en": "A lightweight, deployable U-Net that uses microwave satellite measurements to forecast rainfall over Ghana as accurately as, or better than, ECMWF's 18-hour forecasts. Bayesian inference (SGLD) adds predictive uncertainty, and combining the model with numerical weather prediction improves results further.",
+        "as": "উপগ্ৰহৰ microwave তথ্য ব্যৱহাৰ কৰা এটা সৰু, সহজে চলাব পৰা U-Net মডেল, যিয়ে ঘানাৰ বৰষুণৰ পূৰ্বানুমান ECMWF-ৰ ১৮ ঘণ্টীয়া পূৰ্বানুমানৰ সমান বা তাতকৈ ভালকৈ কৰে। Bayesian inference (SGLD)-এ অনিশ্চয়তাৰ হিচাপ দিয়ে, আৰু numerical weather prediction-ৰ সৈতে মিলালে ফলাফল আৰু ভাল হয়।"
+      },
+      "tags": [
+        "U-Net",
+        "Bayesian ML (SGLD)",
+        "Satellite microwave data"
+      ],
+      "links": [
+        {
+          "type": "project",
+          "url": "https://math.bu.edu/people/atchade/rainfall.html/"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/2410.14062"
+        }
+      ]
+    },
+    {
+      "status": "past",
+      "years": "2022–2023",
+      "image": "assets/img/projects/h2oforall.jpg",
+      "imageAlt": "H2OforAll project logo",
+      "title": "H2OforAll",
+      "summary": {
+        "en": "Horizon Europe project “Innovative Integrated Tools and Technologies to Protect and Treat Drinking Water from Disinfection Byproducts (DBPs)”, with 17 partner organisations and a total budget of €3,452,700.50. I led Work Package 2, coordinating researchers across Europe to develop frameworks for detecting DBPs in drinking water. Our paper from this work won the ACS ES&T Water Best Paper Award.",
+        "as": "খোৱাপানীক জীৱাণুনাশকৰ উপজাত পদাৰ্থ (DBP)-ৰ পৰা সুৰক্ষিত ৰখাৰ বাবে ইউৰোপীয় সংঘৰ Horizon Europe প্ৰকল্প — ১৭টা অংশীদাৰ প্ৰতিষ্ঠান, মুঠ বাজেট €3,452,700.50। মই Work Package 2-ৰ নেতৃত্ব দি খোৱাপানীত DBP চিনাক্ত কৰাৰ পদ্ধতিৰ বাবে ইউৰোপৰ গৱেষকসকলৰ সমন্বয় কৰিছিলোঁ। এই কামৰ গৱেষণা-পত্ৰই ACS ES&T Water-ৰ Best Paper Award পায়।"
+      },
+      "tags": [
+        "Horizon Europe",
+        "Drinking water",
+        "Public health"
+      ],
+      "links": [
+        {
+          "type": "project",
+          "url": "https://h2oforall.eu/"
+        },
+        {
+          "type": "paper",
+          "url": "https://doi.org/10.1021/acsestwater.3c00664"
+        }
+      ]
+    },
+    {
+      "status": "past",
+      "icon": "tree",
+      "title": {
+        "en": "National-scale tree inventory of Cyprus",
+        "as": "চাইপ্ৰাছৰ গছৰ দেশজোৰা তালিকা"
+      },
+      "summary": {
+        "en": "Deep learning models that detected and counted more than 54 million trees across the Republic of Cyprus from 50 cm satellite imagery, with over 90% accuracy.",
+        "as": "৫০ ছেণ্টিমিটাৰ resolution-ৰ উপগ্ৰহৰ ছবিৰ পৰা চাইপ্ৰাছজুৰি ৫ কোটি ৪০ লাখতকৈ অধিক গছ ৯০%-তকৈ অধিক সঠিকতাৰে চিনাক্ত আৰু গণনা কৰা deep learning মডেল।"
+      },
+      "tags": [
+        "Object detection",
+        "Satellite imagery",
+        "Cyprus"
+      ]
+    },
+    {
+      "status": "past",
+      "icon": "layers",
+      "title": {
+        "en": "Land use and land cover of Cyprus in 1990",
+        "as": "১৯৯০ চনৰ চাইপ্ৰাছৰ land use আৰু land cover"
+      },
+      "summary": {
+        "en": "Country-wide land use and land cover maps for 1990, built from Landsat 1–5 imagery with CORINE reference classes, to measure how the land has changed over decades.",
+        "as": "দশকজুৰি ভূমিৰ পৰিৱৰ্তন জুখিবলৈ Landsat 1–5-ৰ ছবি আৰু CORINE শ্ৰেণীৰে প্ৰস্তুত কৰা ১৯৯০ চনৰ গোটেই দেশৰ land use আৰু land cover মানচিত্ৰ।"
+      },
+      "tags": [
+        "Landsat",
+        "CORINE",
+        "Historical mapping"
+      ]
+    },
+    {
+      "status": "past",
+      "icon": "globe",
+      "title": "GAEA geo-analytical platform",
+      "summary": {
+        "en": "Core AI segmentation modules for GAEA, a multi-service geospatial platform and country-scale environmental digital twin of Cyprus.",
+        "as": "চাইপ্ৰাছৰ পৰিৱেশৰ digital twin, GAEA geospatial platform-ৰ মূল AI segmentation অংশ।"
+      },
+      "tags": [
+        "Segmentation",
+        "Digital twin"
+      ],
+      "links": [
+        {
+          "type": "project",
+          "url": "https://gaea.cyens.org.cy/"
+        }
+      ]
+    },
+    {
+      "status": "past",
+      "image": "assets/img/projects/area-estimation.jpg",
+      "imageAlt": "Satellite image of a neighbourhood with detected swimming pools highlighted in blue",
+      "title": {
+        "en": "Area estimation from satellite images",
+        "as": "উপগ্ৰহৰ ছবিৰ পৰা ক্ষেত্ৰফল নিৰ্ণয়"
+      },
+      "summary": {
+        "en": "Estimating the area covered by swimming pools and buildings in a study region from high-resolution satellite imagery, using state-of-the-art proprietary AI models.",
+        "as": "উচ্চ-resolution উপগ্ৰহৰ ছবি আৰু AI মডেলৰে এটা অঞ্চলত চুইমিং পুল আৰু ঘৰ-দুৱাৰে আগুৰি থকা মাটিৰ পৰিমাণ নিৰ্ণয়।"
+      },
+      "tags": [
+        "Segmentation",
+        "High-resolution imagery"
+      ]
+    },
+    {
+      "status": "past",
+      "years": "2020–2022",
+      "image": "assets/img/projects/change-detection.jpg",
+      "imageAlt": "Diagram of a Siamese network comparing two satellite images to produce a change map",
+      "title": {
+        "en": "Land use and land cover change detection",
+        "as": "Land use আৰু land cover-ৰ পৰিৱৰ্তন চিনাক্তকৰণ"
+      },
+      "summary": {
+        "en": "Detecting land use change around Cyprus with deep Siamese neural networks and weakly supervised learning.",
+        "as": "Deep Siamese neural networks আৰু weakly supervised learning-ৰে চাইপ্ৰাছৰ land use-ৰ পৰিৱৰ্তন চিনাক্তকৰণ।"
+      },
+      "tags": [
+        "Siamese networks",
+        "Weak supervision"
+      ],
+      "links": [
+        {
+          "type": "pdf",
+          "url": "https://superworld.cyens.org.cy/andreas/papers/land_change_CAIP21.pdf"
+        }
+      ]
+    },
+    {
+      "status": "past",
+      "years": "2017–2022",
+      "image": "assets/img/projects/adaptive-land-cover.jpg",
+      "imageAlt": "Flow diagram of the adaptive land cover classification method",
+      "title": {
+        "en": "Adaptive land cover classification (Ph.D.)",
+        "as": "Adaptive land cover classification (পিএইচডি)"
+      },
+      "summary": {
+        "en": "Deep learning methods that keep land cover classifiers accurate when images come from new sensors, regions or seasons, using domain adaptation across satellite and drone imagery.",
+        "as": "নতুন sensor, অঞ্চল বা ঋতুৰ ছবিতো land cover classification সঠিক ৰাখিবলৈ উপগ্ৰহ আৰু ড্ৰোনৰ ছবিত domain adaptation ব্যৱহাৰ কৰা deep learning পদ্ধতি।"
+      },
+      "tags": [
+        "Domain adaptation",
+        "Remote sensing",
+        "UAV"
+      ],
+      "links": [
+        {
+          "type": "thesis",
+          "url": "https://shodhganga.inflibnet.ac.in/handle/10603/428520"
+        },
+        {
+          "type": "slides",
+          "url": "docs/thesis-presentation.pptx"
+        }
+      ]
+    }
+  ]
+}
